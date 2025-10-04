@@ -1,0 +1,2 @@
+[functions.price-ingestion]
+verify_jwt = false

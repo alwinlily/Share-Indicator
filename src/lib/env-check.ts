@@ -25,7 +25,7 @@ export function checkEnvironmentVariables() {
     allConfigured: false,
   };
 
-  status.allConfigured = status.clerk && status.supabase && status.ai;
+  status.allConfigured = status.clerk && status.supabase;
 
   return status;
 }

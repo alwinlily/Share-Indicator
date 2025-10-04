@@ -1,0 +1,2 @@
+[functions.alert-evaluation]
+verify_jwt = false
